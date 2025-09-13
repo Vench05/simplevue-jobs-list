@@ -1,5 +1,3 @@
-# hyrule-jobs
-
 ## Project setup
 ```
 npm install
